@@ -66,4 +66,4 @@ MIT License
 
 ## Author
 
-Created for medical imaging format conversion tasks.
+wyek1n
